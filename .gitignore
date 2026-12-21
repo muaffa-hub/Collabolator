@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Rust
+target/
+*.exe
+
+# Editor
+.vscode/
+
+# Windows
+Thumbs.db
