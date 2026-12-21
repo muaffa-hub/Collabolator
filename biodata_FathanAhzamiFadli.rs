@@ -5,7 +5,7 @@ fn main() {
     let umur = 21;
     let pekerjaan = "Mahasiswa";
     let domisili = "Yogyakarta, Indonesia";
-    let hobi = "main CTF serta me-Reverse Engineering software pemerintah";
+    let hobi = "Vibe Coding pakai GPT-6.3 Astra dengan effort MAX, cihuyyy.";
 
     println!("========================================");
     println!("            IDENTITAS DIRI              ");
