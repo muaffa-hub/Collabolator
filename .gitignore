@@ -19,3 +19,6 @@ Thumbs.db
 # Linux
 *~
 .Trash-*
+
+# macOS
+.DS_Store
